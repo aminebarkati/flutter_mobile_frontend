@@ -1,0 +1,95 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+ 
+# Local environment and secrets
+.env
+.env.*
+*.keystore
+*.jks
+
+# Android local machine config/signing
+android/local.properties
+android/key.properties
+
+# Flutter version manager
+.fvm/
+
+#### Platform and IDE specific ignores
+
+# iOS / Xcode
+ios/Pods/
+ios/Podfile.lock
+ios/Runner.xcworkspace/
+ios/Runner/xcuserdata/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+*.xcuserstate
+DerivedData/
+
+# Android / Gradle
+android/.gradle/
+android/app/build/
+android/build/
+android/.idea/
+
+# macOS
+macos/Pods/
+macos/Podfile.lock
+macos/Runner.xcworkspace/
+macos/Flutter/ephemeral/
+
+# Linux
+linux/flutter/ephemeral/
+linux/build/
+
+# Windows
+windows/flutter/ephemeral/
+windows/runner/Release/
+windows/runner/Debug/
+
+# Web / general build outputs
+build/
+build/web/
